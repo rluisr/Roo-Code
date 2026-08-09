@@ -19,6 +19,7 @@ import {
 	vscodeLlmDefaultModelId,
 	openAiCodexModels,
 	sambaNovaModels,
+	haiModels,
 	internationalZAiModels,
 	mainlandZAiModels,
 	fireworksModels,
@@ -305,6 +306,11 @@ function getSelectedModel({
 		case "sambanova": {
 			const id = apiConfiguration.apiModelId ?? defaultModelId
 			const info = sambaNovaModels[id as keyof typeof sambaNovaModels]
+			return { id, info }
+		}
+		case "hai": {
+			const id = apiConfiguration.apiModelId ?? defaultModelId
+			const info = haiModels[id as keyof typeof haiModels]
 			return { id, info }
 		}
 		case "fireworks": {

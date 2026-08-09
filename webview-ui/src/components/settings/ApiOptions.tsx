@@ -26,6 +26,7 @@ import {
 	bedrockDefaultModelId,
 	vertexDefaultModelId,
 	sambaNovaDefaultModelId,
+	haiDefaultModelId,
 	internationalZAiDefaultModelId,
 	mainlandZAiDefaultModelId,
 	fireworksDefaultModelId,
@@ -84,6 +85,7 @@ import {
 	QwenCode,
 	Requesty,
 	SambaNova,
+	Hai,
 	Unbound,
 	Vertex,
 	VSCodeLM,
@@ -349,6 +351,7 @@ const ApiOptions = ({
 				bedrock: { field: "apiModelId", default: bedrockDefaultModelId },
 				vertex: { field: "apiModelId", default: vertexDefaultModelId },
 				sambanova: { field: "apiModelId", default: sambaNovaDefaultModelId },
+				hai: { field: "apiModelId", default: haiDefaultModelId },
 				zai: {
 					field: "apiModelId",
 					default:
@@ -665,6 +668,13 @@ const ApiOptions = ({
 
 					{selectedProvider === "sambanova" && (
 						<SambaNova
+							apiConfiguration={apiConfiguration}
+							setApiConfigurationField={setApiConfigurationField}
+						/>
+					)}
+
+					{selectedProvider === "hai" && (
+						<Hai
 							apiConfiguration={apiConfiguration}
 							setApiConfigurationField={setApiConfigurationField}
 						/>

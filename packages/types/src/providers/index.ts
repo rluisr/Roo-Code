@@ -17,6 +17,7 @@ export * from "./poe.js"
 export * from "./qwen-code.js"
 export * from "./requesty.js"
 export * from "./sambanova.js"
+export * from "./hai.js"
 export * from "./unbound.js"
 export * from "./vertex.js"
 export * from "./vscode-llm.js"
@@ -40,6 +41,7 @@ import { poeDefaultModelId } from "./poe.js"
 import { qwenCodeDefaultModelId } from "./qwen-code.js"
 import { requestyDefaultModelId } from "./requesty.js"
 import { sambaNovaDefaultModelId } from "./sambanova.js"
+import { haiDefaultModelId } from "./hai.js"
 import { unboundDefaultModelId } from "./unbound.js"
 import { vertexDefaultModelId } from "./vertex.js"
 import { vscodeLlmDefaultModelId } from "./vscode-llm.js"
@@ -101,6 +103,8 @@ export function getProviderDefaultModelId(
 			return vscodeLlmDefaultModelId
 		case "sambanova":
 			return sambaNovaDefaultModelId
+		case "hai":
+			return haiDefaultModelId
 		case "fireworks":
 			return fireworksDefaultModelId
 		case "qwen-code":

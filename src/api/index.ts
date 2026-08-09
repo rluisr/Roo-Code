@@ -28,6 +28,7 @@ import {
 	LiteLLMHandler,
 	QwenCodeHandler,
 	SambaNovaHandler,
+	HaiHandler,
 	ZAiHandler,
 	FireworksHandler,
 	VercelAiGatewayHandler,
@@ -165,6 +166,8 @@ export function buildApiHandler(configuration: ProviderSettings): ApiHandler {
 			return new LiteLLMHandler(options)
 		case "sambanova":
 			return new SambaNovaHandler(options)
+		case "hai":
+			return new HaiHandler(options)
 		case "zai":
 			return new ZAiHandler(options)
 		case "fireworks":
